@@ -71,3 +71,4 @@ tapi worth dipantau di halaman usage console kalau linknya tersebar luas.
 - Tambah rate-limiting per-IP di `api/chat.js` kalau khawatir ada yang spam.
 - Custom domain (misal `curhat.in` beneran) bisa disambungkan langsung dari
   dashboard Vercel → Settings → Domains.
+
